@@ -1,0 +1,67 @@
+/* Optimized Filter Styles */
+.category-link, 
+.brand-link, 
+.size-link, 
+.color-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    padding: 5px 0;
+    transition: color 0.3s ease; /* Smooth hover effect */
+}
+
+.category-link:hover, 
+.brand-link:hover, 
+.size-link:hover, 
+.color-link:hover {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.category-link input[type="checkbox"], 
+.brand-link input[type="checkbox"], 
+.size-link input[type="checkbox"], 
+.color-link input[type="checkbox"] {
+    margin-right: 8px;
+    pointer-events: none;
+    width: 16px;
+    height: 16px;
+    transform: scale(0.9); /* Slightly smaller checkbox */
+}
+
+.category-link.active input[type="checkbox"], 
+.brand-link.active input[type="checkbox"], 
+.size-link.active input[type="checkbox"], 
+.color-link.active input[type="checkbox"] {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+/* Alternative - even more compact */
+.filter-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.filter-link:hover {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.filter-link input[type="checkbox"] {
+    margin-right: 8px;
+    pointer-events: none;
+    width: 16px;
+    height: 16px;
+    transform: scale(0.9);
+}
+
+.filter-link.active input[type="checkbox"] {
+    background-color: #007bff;
+    border-color: #007bff;
+}

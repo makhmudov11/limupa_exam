@@ -1,0 +1,21 @@
+.header-action-btn {
+    width: 27.5px;
+    height: 27.5px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;               /* Markazlash uchun */
+    align-items: center;         /* Vertikal markaz */
+    justify-content: center;     /* Gorizontal markaz */
+    font-size: 16px;
+    padding: 0;                  /* Qo‘shimcha joyni olib tashlash */
+    border: none;                /* Chegarani olib tashlash */
+    .header-action-btn {
+    margin-left: auto; /* chapdan bo‘sh joy */
+}
+
+}
+.header-action-btn i {
+    position: relative;
+    top: 0; /* kerak bo‘lsa -1px yoki 1px qilib sozlaysan */
+}
